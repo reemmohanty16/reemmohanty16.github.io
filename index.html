@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="color-scheme" content="light">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reem Mohanty, design engineer</title>
+<meta name="description" content="Reem Mohanty designs and builds AI products. Founder and creative director of Bannabre: the app, the website, the brand and the reels.">
+<meta property="og:title" content="Reem Mohanty, design engineer">
+<meta property="og:description" content="I designed and built Bannabre: the app, the website, the brand and the reels.">
+<meta property="og:image" content="https://reemmohanty16.github.io/img/og.jpg">
+<meta property="og:url" content="https://reemmohanty16.github.io/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="favicon.png">
+
+<meta name="claude:search" content="A designer and founder's portfolio that opens on a live replay of her AI stylist building outfits around one secondhand skirt, on a grainy blue sky, with an agent log and a printed receipt. Below: what Bannabre is and how it works, how its Y2K look came together with before and after screens, the colors, type and house rules, a published study on AI image search, and AI tools she built at Hearst. Y2K desktop windows over a clean white page.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Courier+Prime:wght@400;700&family=Host+Grotesk:wght@400;500;600;700&family=Silkscreen&display=swap" rel="stylesheet">
+<style>
+/* VOICE   a founder and designer talking plainly about her own product: warm, specific, easy for anyone to follow
+   IDEA    her product at work: the Bannabre stylist builds a look on the brand's sky while its log shows the real steps
+   PICTURE the replay stage (ask, look, receipt, log windows), then real screens, then-and-now phones, the parts sheet, diagrams
+   COLOUR and TYPE  Bannabre sky leads, ink and white support, window pink is the accent; Archivo 125% black titles, Host Grotesk text, Courier Prime receipts, Silkscreen window titles
+   LAYOUT  title and bio over a three-column stage; cases as full-width bands; a flat blue band for research; sky again at the footer */
+:root{color-scheme:light;--bg:light-dark(#fff,#0d0f15);--ink:light-dark(#111111,#f1f2f6);--soft:light-dark(#565966,#a5a9b8);--line:light-dark(#e2e3e9,#2a2e3a);--panel:light-dark(#f4f4f2,#161922);--win:light-dark(#fff,#171a23);--edge:light-dark(#111111,#000);--sky:light-dark(#2f68c8,#8fb0ff);--blue:light-dark(#2d60c2,#16284f);--pink:#ffc6e3;--hot:#ff6fb5;--skyf:none;--fade:transparent}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Host Grotesk',system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:'Archivo',sans-serif;font-stretch:125%;font-weight:900;letter-spacing:-.03em;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,3.6vw,48px)}h3{font-size:clamp(21px,2vw,26px);font-weight:800}p{margin:0}a{color:inherit}img{display:block;max-width:100%}
+.band{padding:clamp(52px,7vw,104px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}.lede{font-size:clamp(17px,1.4vw,19px);color:var(--soft);max-width:38em;margin-top:18px}.lede+.lede{margin-top:14px}
+.w{background:var(--win);border:2px solid var(--edge);border-radius:14px;box-shadow:6px 6px 0 var(--edge);overflow:hidden}
+.wt{display:flex;align-items:center;gap:6px;height:34px;padding:0 12px;background:var(--pink);border-bottom:2px solid var(--edge);color:#111}.wt i{flex:none;width:12px;height:12px;border-radius:50%;border:2px solid #111;background:#fff}.wt i:first-child{background:var(--hot)}
+.wt span{flex:1;text-align:center;margin-right:46px;font:13px/1 'Silkscreen',monospace;text-transform:lowercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 18px;border-radius:999px;border:2.5px solid #111;background:#fff;color:#111;box-shadow:4px 5px 0 #111;font:700 15px 'Host Grotesk',sans-serif;text-decoration:none;white-space:nowrap;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 3px 0 #111}.btn.dk{background:#111;color:#fff}:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.k{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:18px}.k div{font-size:14px;color:var(--soft)}.k b{display:block;font:900 27px/1.1 'Archivo',sans-serif;font-stretch:112%;letter-spacing:-.02em;color:var(--ink)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:2px solid var(--edge)}
+nav .in{display:flex;align-items:center;gap:clamp(14px,2.2vw,28px);min-height:60px;max-width:calc(1240px + 10vw);margin:0 auto;padding:0 max(5vw,16px)}
+nav a{display:inline-flex;align-items:center;min-height:44px}nav .me{margin-right:auto;font:900 19px/1 'Archivo',sans-serif;font-stretch:125%;letter-spacing:-.03em;text-decoration:none}
+nav a.l{font-weight:600;font-size:15px;text-decoration:none;color:var(--soft)}nav a.l:hover{color:var(--ink)}
+@media(max-width:760px){nav a.l{display:none}nav a.l.keep{display:inline-flex}}
+</style>
+<nav><div class="in">
+<a class="me" href="#top">Reem Mohanty</a>
+<a class="l" href="#work">Work</a><a class="l" href="#play">Play</a><a class="l" href="#bannabre">Bannabre</a><a class="l" href="#creative">Reels</a><a class="l" href="#design">Design</a><a class="l" href="#research">Research</a><a class="l" href="#hearst">Hearst</a><a class="l keep" href="Reem-Mohanty-Resume.pdf">Resume</a>
+</div></nav>
+
+<style>
+.hero{position:relative;isolation:isolate;padding:clamp(26px,3vw,40px) max(5vw,16px) clamp(34px,5vw,60px)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:#3f7fd9 url(img/sky-top.webp) center top/cover no-repeat;filter:var(--skyf)}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:32%;z-index:-1;background:linear-gradient(transparent,var(--fade))}
+.htop{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:end;max-width:1240px;margin:0 auto}
+.hero h1{color:#fff;font-size:clamp(30px,3.2vw,44px);line-height:1.04;text-shadow:3px 3px 0 #111}
+.bio{background:var(--win);border:2px solid var(--edge);border-radius:14px;box-shadow:6px 6px 0 var(--edge);padding:16px 18px 18px;font-size:16px;line-height:1.55}
+.bio .btns{display:flex;flex-wrap:wrap;gap:10px 12px;margin-top:14px}.bio .btn{min-height:44px;font-size:14px;padding:0 15px}
+.stage{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr) minmax(0,1fr);grid-template-areas:"ask look rc" "log look rc";gap:22px 26px;max-width:1240px;margin:clamp(24px,2.6vw,34px) auto 0;align-items:start}
+.ask{grid-area:ask}.lookw{grid-area:look}.rcw{grid-area:rc;margin-top:44px}.logw{grid-area:log}
+.askb{padding:14px 16px 14px;display:grid;gap:12px}
+.pin{display:flex;align-items:center;gap:12px;padding:8px 10px;border:2px dashed var(--ink);border-radius:10px}
+.pin img{width:64px;height:46px;object-fit:contain}.pin b{display:block;font:700 13px/1.3 'Courier Prime',monospace}.pin span{font-size:13px;color:var(--soft)}
+.req{font:700 16px/1.4 'Courier Prime',monospace;min-height:2.8em}
+.caret{display:inline-block;width:8px;height:1.05em;margin-left:2px;vertical-align:-3px;background:currentColor;animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+.dirs{display:flex;flex-wrap:wrap;gap:8px}
+.dirs button{min-height:44px;padding:0 14px;border:2px solid #111;border-radius:999px;background:#fff;color:#111;box-shadow:2px 3px 0 #111;font:600 14px 'Host Grotesk',sans-serif;cursor:pointer}
+.dirs button[aria-pressed=true]{background:#111;color:#fff}
+.ctl{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px;color:var(--soft)}
+.ctl button{min-height:44px;padding:0 4px;border:0;background:none;color:var(--ink);font:600 14px 'Host Grotesk',sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.fl{position:relative;aspect-ratio:5/6;background:#f3f3f1}
+.pc{position:absolute;opacity:0;transform:translateY(14px) scale(.94);transition:opacity .4s ease,transform .6s cubic-bezier(.2,.8,.2,1);filter:drop-shadow(0 10px 12px rgba(0,0,0,.16))}
+.pc.on{opacity:1;transform:none}.pc img{width:100%;height:auto}
+.tg{position:absolute;left:-4px;top:-8px;padding:2px 5px;background:#fff;color:#111;font:600 13px/1 'Host Grotesk',sans-serif;box-shadow:1px 2px 0 rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06);white-space:nowrap}
+.rc{background:#fff;color:#111;font:14px/1.35 'Courier Prime',monospace;padding:16px 18px}
+.rh{text-align:center;padding-bottom:10px;border-bottom:1.5px dashed #999}.rh b{display:block;font:900 26px/1 'Archivo',sans-serif;font-stretch:125%;letter-spacing:-.04em}.rh span{display:block;margin-top:6px}
+.rl{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:8px;padding:8px 0;border-bottom:1.5px dashed #999;opacity:0;transform:translateY(6px);transition:opacity .3s,transform .4s}
+.rl.on,.rt.on,.rn.on{opacity:1;transform:none}.rl small{display:block;font-size:13px;color:#555}.rl>b:last-child{white-space:nowrap}
+.rt{display:flex;justify-content:space-between;font-weight:700;padding-top:11px;opacity:0;transition:opacity .3s}.rn{margin-top:6px;font-size:13px;opacity:0;transition:opacity .3s}
+.logb{list-style:none;margin:0;padding:12px 16px 14px;font:13px/1.55 'Courier Prime',monospace;min-height:270px}
+.logb li{display:grid;grid-template-columns:6.5ch minmax(0,1fr);gap:8px;animation:ln .35s ease both}.logb b{color:var(--sky)}@keyframes ln{from{opacity:0;transform:translateX(-6px)}}
+.note{max-width:1240px;margin:26px auto 0;font-size:14px;color:var(--soft)}
+@media(max-width:980px){.htop{grid-template-columns:minmax(0,1fr)}.stage{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"look rc" "ask log"}.rcw{margin-top:0}}
+@media(max-width:640px){.stage{grid-template-columns:minmax(0,1fr);grid-template-areas:"look" "ask" "rc" "log"}.logb{min-height:0}}
+</style>
+<header class="hero" id="top">
+<div class="htop">
+<h1>Hi, I'm Reem. I design AI products, from how they behave to how they look, and I build them myself.</h1>
+<div class="bio">
+<p>I'm the founder and creative director of Bannabre, an app for discovering, styling and trying on desirable vintage pieces. At Hearst, I build AI tools for the infrastructure team.</p>
+<div class="btns"><a class="btn dk" href="mailto:reemmohanty16@gmail.com">reemmohanty16@gmail.com</a><a class="btn" href="Reem-Mohanty-Resume.pdf">Resume</a></div>
+</div>
+</div>
+<div class="stage" id="stage">
+<div class="w ask"><div class="wt"><i></i><i></i><i></i><span>ask bannabre</span></div><div class="askb">
+<div class="pin"><img src="img/p/skirt.webp" alt=""><div><b>suede_skirt.jpg</b><span>your piece, pinned</span></div></div>
+<p class="req" aria-label="Request: style my suede mini skirt three ways"><span id="req">style my suede mini skirt three ways</span><i class="caret" aria-hidden="true"></i></p>
+<div class="dirs" id="dirs" role="group" aria-label="Looks"></div>
+<div class="ctl"><span id="dirnote">Three looks for one skirt</span><button type="button" id="pp" aria-pressed="false">Pause</button></div>
+</div></div>
+<div class="w lookw"><div class="wt"><i></i><i></i><i></i><span id="lkname">look_01.jpg</span></div><div class="fl" id="fl" role="img" aria-label="An outfit laid out flat, built around a brown suede mini skirt"></div></div>
+<div class="w rcw"><div class="wt"><i></i><i></i><i></i><span>receipt.txt</span></div><div class="rc"><div class="rh"><b>bannabre</b><span id="rlook">look 01, brunch on sunday</span></div><div id="rows"></div><div class="rt" id="rt"><span>the rest of the look</span><span id="rtot"></span></div><p class="rn" id="rn"></p></div></div>
+<div class="w logw"><div class="wt"><i></i><i></i><i></i><span>what the app is doing</span></div><ol class="logb" id="log" aria-label="What the app is doing"></ol></div>
+</div>
+<p class="note">This is the demo from bannabre.com, replayed. The pieces and prices are examples. The steps in the log are the ones the real app runs.</p>
+</header>
+<style>
+.wk-show{position:relative;isolation:isolate;overflow:hidden;padding:clamp(30px,3.4vw,48px) max(5vw,16px) clamp(40px,5vw,72px);background:#3f7fd9 url(img/sky-top.webp) center 30%/cover no-repeat;border-top:2px solid #111}
+.wk-in{max-width:1280px;margin:0 auto}
+.wk-stage{position:relative;height:clamp(620px,58vw,800px)}
+.wk-stage>*{position:absolute;--dx:0px;--dy:0px;--px:0px;--py:0px;--r:0deg;transform:translate(calc(var(--dx) + var(--px)),calc(var(--dy) + var(--py))) rotate(var(--r));opacity:0;translate:0 44px;transition:opacity .6s ease var(--d,0s),translate .9s cubic-bezier(.2,.9,.25,1.12) var(--d,0s),transform .35s ease-out}
+.wk-stage.wk-on>*{opacity:1;translate:0 0}
+.wk-stage>.wk-held{transition-property:opacity,translate;z-index:50}
+.wk-copy{left:0;top:0;width:44%;z-index:7;--d:0s}
+.wk-copy h2{color:#fff;font-size:clamp(42px,5.6vw,88px);line-height:.93;letter-spacing:-.045em;text-shadow:4px 4px 0 #111}
+.wk-sub{margin-top:clamp(16px,2vw,26px);max-width:22em;background:#fff;color:#111;border:2px solid #111;border-radius:14px;box-shadow:6px 6px 0 #111;padding:13px 17px;font-size:16px;line-height:1.5}
+.wk-sub a{color:#111;font-weight:700}
+.wk-stage .w img{display:block;width:100%;height:auto}
+.wk-site{left:41%;top:1%;width:43%;--r:1.4deg;--d:.12s;z-index:2}
+.wk-vid{right:0;top:6%;width:clamp(190px,17.5%,238px);--r:-3deg;--d:.3s;z-index:5}
+.wk-try{left:0;top:52%;width:35%;--r:-2deg;--d:.45s;z-index:4}
+.wk-rack{left:37%;top:56%;width:33%;--r:1.8deg;--d:.6s;z-index:3}
+.wk-phone{background:#111;border-radius:34px;padding:9px;box-shadow:6px 6px 0 rgba(17,17,17,.45)}
+.wk-phone video,.wk-phone img{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:25px;background:#000}
+.wk-phone figcaption{position:absolute;left:50%;bottom:-30px;translate:-50% 0;white-space:nowrap;font:12px/1 'Silkscreen',monospace;color:#fff;text-shadow:1px 1px 0 #111}
+.wk-stk{pointer-events:none;height:auto;filter:drop-shadow(3px 4px 0 rgba(17,17,17,.22))}
+.wk-s1{left:35%;top:30%;width:92px;--r:-12deg;--d:.75s;z-index:8}
+.wk-s2{right:16%;top:-3%;width:58px;--r:16deg;--d:.85s;z-index:8}
+.wk-c1{right:2%;top:70%;width:150px;--r:8deg;--d:.9s;z-index:6}
+.wk-c2{left:72%;top:58%;width:116px;--r:-10deg;--d:.95s;z-index:6}
+.wk-drag .wt,.wk-phone.wk-drag{cursor:grab}.wk-held .wt,.wk-phone.wk-held{cursor:grabbing}
+.wk-hint{position:absolute;right:0;bottom:0;margin:0;color:#fff;font:13px/1 'Silkscreen',monospace;text-shadow:1px 1px 0 #111;display:none}
+@media (pointer:fine) and (min-width:901px){.wk-hint{display:block}}
+@media (max-width:900px){
+ .wk-stage{height:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+ .wk-stage>*{position:relative;left:auto;top:auto;right:auto;width:auto;--r:0deg}
+ .wk-copy,.wk-site,.wk-try{grid-column:1/-1;width:100%}.wk-rack{width:100%}.wk-vid{width:100%;max-width:240px;justify-self:center;margin-bottom:36px}.wk-stk{display:none}
+}
+@media (prefers-reduced-motion:reduce){.wk-stage>*{opacity:1;translate:0 0;transition:none}}
+.wk-play .lede{max-width:40em}
+.wk-mix{margin-top:clamp(22px,3vw,36px)}
+.wk-mix iframe{display:block;width:100%;height:min(820px,82vh);border:0;background:#fff}
+.wk-mixshot{display:none;position:relative;text-decoration:none}
+.wk-mixshot img{display:block;width:100%;height:auto}
+.wk-mixshot .btn{position:absolute;left:50%;bottom:16px;translate:-50% 0}
+@media (max-width:900px){.wk-mix iframe{display:none}.wk-mixshot{display:block}}
+</style>
+<section class="wk-show" id="work" aria-labelledby="work-h">
+<div class="wk-in">
+<div class="wk-stage" data-stage>
+<div class="wk-copy" data-depth="0.15"><h2 id="work-h">I designed and built Bannabre.</h2>
+<p class="wk-sub">The app, the website, the brand and the reels, from the first sketch to the live product at <a href="https://bannabre.com" target="_blank" rel="noopener">bannabre.com</a>.</p></div>
+<figure class="w wk-site wk-drag" data-depth="0.5"><div class="wt"><i></i><i></i><i></i><span>bannabre.com</span></div><img src="img/hero.webp" width="2160" height="1440" alt="The bannabre.com homepage: the chrome Bannabre wordmark on a cloudy blue sky, the line curates outfits nobody else has, and real pieces floating around it"></figure>
+<figure class="wk-phone wk-vid wk-drag" data-depth="1.1"><video src="img/wib.mp4" poster="img/wib-poster.webp" muted loop playsinline autoplay preload="metadata" aria-label="What is Bannabre, a short reel: a found jacket, a closet, and asking Bannabre where you're going"></video><figcaption>what_is_bannabre.mp4</figcaption></figure>
+<figure class="w wk-try wk-drag" data-depth="0.9"><div class="wt"><i></i><i></i><i></i><span>try-on</span></div><img src="img/tryon.webp" width="1440" height="840" alt="Try-on on the website: see it on you first, with a window showing a look on a person"></figure>
+<figure class="w wk-rack wk-drag" data-depth="0.8"><div class="wt"><i></i><i></i><i></i><span>the rack</span></div><img src="img/rack.webp" width="1440" height="1040" alt="The rack on the website: one-of-a-kind pieces with prices and a style this button on each"></figure>
+<img class="wk-stk wk-s1" src="img/star.webp" alt="" data-depth="1.6">
+<img class="wk-stk wk-s2" src="img/star.webp" alt="" data-depth="1.9">
+<img class="wk-stk wk-c1" src="img/cut/boots.webp" alt="" data-depth="1.4">
+<img class="wk-stk wk-c2" src="img/cut/claw.webp" alt="" data-depth="1.7">
+<p class="wk-hint">drag the windows around</p>
+</div>
+</div>
+</section>
+<section class="band wk-play" id="play"><div class="wrap">
+<h2>Mix your own.</h2>
+<p class="lede">When every part of a screen has a few good options, mocking up each combination takes forever. So for the app's home, look and shop screens, I built a mixer instead: tap a part, and all three screens change.</p>
+<div class="w wk-mix"><div class="wt"><i></i><i></i><i></i><span>bannabre mixer</span></div>
+<iframe src="mixer/index.html" title="Bannabre mixer: tap a part and all three screens change" loading="lazy"></iframe>
+<a class="wk-mixshot" href="mixer/index.html" target="_blank" rel="noopener"><img src="img/mixer-shot.webp" width="1280" height="800" alt="The mixer: option buttons on the left and three app screens on the right" loading="lazy"><span class="btn dk">Open the mixer</span></a>
+</div>
+</div></section>
+<script>
+(()=>{const st=document.querySelector('[data-stage]');if(!st)return;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){st.classList.add('wk-on');o.disconnect();}}),{threshold:.12}).observe(st);
+const v=st.querySelector('video');
+if(v){if(reduce){v.removeAttribute('autoplay');try{v.pause()}catch(e){}}
+new IntersectionObserver(es=>es.forEach(e=>{if(reduce)return;if(e.isIntersecting){const p=v.play();if(p&&p.catch)p.catch(()=>{})}else v.pause()}),{threshold:.2}).observe(v);}
+if(!matchMedia('(pointer: fine)').matches)return;
+const wide=()=>innerWidth>900;
+const items=[...st.querySelectorAll('[data-depth]')];let raf=0,mx=0,my=0;
+if(!reduce){st.addEventListener('pointermove',e=>{if(!wide())return;const r=st.getBoundingClientRect();mx=(e.clientX-r.left)/r.width-.5;my=(e.clientY-r.top)/r.height-.5;if(!raf)raf=requestAnimationFrame(()=>{raf=0;items.forEach(el=>{const d=+el.dataset.depth;el.style.setProperty('--px',(mx*d*-16).toFixed(1)+'px');el.style.setProperty('--py',(my*d*-12).toFixed(1)+'px')})})});
+st.addEventListener('pointerleave',()=>items.forEach(el=>{el.style.setProperty('--px','0px');el.style.setProperty('--py','0px')}));}
+let z=20;st.querySelectorAll('.wk-drag').forEach(el=>{const h=el.querySelector('.wt')||el;let sx=0,sy=0,ox=0,oy=0,id=null;
+h.addEventListener('pointerdown',e=>{if(!wide()||e.button!==0)return;id=e.pointerId;h.setPointerCapture(id);sx=e.clientX;sy=e.clientY;ox=parseFloat(el.style.getPropertyValue('--dx'))||0;oy=parseFloat(el.style.getPropertyValue('--dy'))||0;el.classList.add('wk-held');el.style.zIndex=++z;e.preventDefault()});
+h.addEventListener('pointermove',e=>{if(e.pointerId!==id)return;el.style.setProperty('--dx',(ox+e.clientX-sx)+'px');el.style.setProperty('--dy',(oy+e.clientY-sy)+'px')});
+const up=e=>{if(e.pointerId!==id)return;id=null;el.classList.remove('wk-held')};h.addEventListener('pointerup',up);h.addEventListener('pointercancel',up)})})();
+</script>
+
+
+<style>
+.head{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:start}
+.spec dl{margin:0;padding:6px 18px 10px;font-size:15px}.spec dl div{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1.5px dashed var(--line)}.spec dl div:last-child{border:0}
+.spec dt{font:700 14px/1.5 'Courier Prime',monospace;color:var(--soft)}.spec dd{margin:0}.spec a{color:var(--sky);font-weight:700;text-decoration:none}
+.gal{margin-top:clamp(40px,5vw,64px)}.rowh{display:flex;justify-content:space-between;align-items:end;gap:16px}.ctl2{display:flex;gap:10px}
+.ctl2 button{width:46px;height:46px;border-radius:50%;border:2px solid #111;background:#fff;color:#111;font-size:18px;box-shadow:3px 3px 0 #111;cursor:pointer}
+.track{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:18px;padding:4px 8px 18px 2px;scrollbar-width:thin}
+.track figure{flex:0 0 min(80%,820px);scroll-snap-align:start;margin:0}.track .w img{width:100%;aspect-ratio:1440/900;object-fit:cover;object-position:top}.track figcaption{font-size:15px;color:var(--soft);margin-top:12px}
+.hc{margin-top:clamp(48px,6vw,80px)}
+.funnel{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px}
+.funnel div{border:2px solid var(--edge);border-radius:12px;padding:12px 14px;background:var(--win);box-shadow:4px 4px 0 var(--edge);font-size:14px;color:var(--soft)}
+.funnel b{display:block;font:900 clamp(28px,3vw,38px)/1 'Archivo',sans-serif;font-stretch:112%;color:var(--ink);margin-bottom:4px}
+.funnel div:last-child{background:var(--pink);color:#111}.funnel div:last-child b{color:#c81f74}
+.hcg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(28px,4vw,52px);margin-top:28px;align-items:start}
+.hcg>div>p{font-size:16px;color:var(--soft)}.hcg>div>p+p{margin-top:12px}
+.tl{font:800 16px/1.25 'Archivo',sans-serif;font-stretch:112%;padding-bottom:8px;margin-bottom:12px;border-bottom:2px solid var(--ink)}
+.dirsg{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;align-items:start}
+.d4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.d4 figure,.nxf{margin:0}.d4 .ph2,.nxf .ph2{border:2px solid var(--edge);border-radius:18px;overflow:hidden;background:#fff;box-shadow:3px 3px 0 var(--edge)}
+.d4 img{width:100%;aspect-ratio:3/5;object-fit:cover;object-position:top}.d4 figcaption{font-size:13px;color:var(--soft);margin-top:6px}.d4 figcaption b{color:var(--ink)}
+.d4 .pick .ph2{outline:3px solid var(--hot);outline-offset:3px}.nxf img{width:100%;height:auto}
+.hcg1{max-width:44em;margin-top:24px}.hcg1 p{font-size:16px;color:var(--soft)}.hcg1 p+p{margin-top:12px}
+.calls{margin-top:clamp(44px,5vw,68px)}
+@media(max-width:900px){.hcg{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.funnel{grid-template-columns:repeat(2,minmax(0,1fr))}.dirsg{grid-template-columns:minmax(0,1fr)}}.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px;margin-top:20px}.four>div{border-top:2px solid var(--ink);padding-top:16px}.four h4{font-size:19px;font-weight:800}.four p{font-size:15.5px;color:var(--soft);margin-top:8px}
+.rk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:clamp(28px,4vw,52px);align-items:center;margin-top:clamp(48px,6vw,80px)}
+.rk p{font-size:16px;color:var(--soft);margin-top:12px}.rk figure{margin:0}
+.ba{background:#f8f7f3;color:#111;padding-bottom:6px}.ba img{width:100%;height:auto}.rk .ba p{margin:0;padding:12px 14px 6px;font-size:14px;color:#555}.ba p b{color:#111;margin-right:8px}
+.arch{margin-top:clamp(48px,6vw,80px)}.arch>p{font-size:15px;color:var(--soft);margin:8px 0 22px;max-width:42em}
+.flow{display:flex;align-items:stretch}.node{flex:1 1 0;background:var(--win);border:2px solid var(--edge);border-radius:12px;box-shadow:4px 4px 0 var(--edge);padding:14px 14px 12px;font-size:14.5px;line-height:1.45}
+.node b{display:block;font:800 17px/1.2 'Archivo',sans-serif;font-stretch:112%;margin-bottom:4px}.node span{color:var(--soft)}.node.key{background:#2f68c8;color:#fff}.node.key span{color:rgba(255,255,255,.9)}
+.arrow{flex:0 0 28px;display:flex;align-items:center;justify-content:center}.arrow::before{content:"";width:100%;height:2px;background:var(--ink)}.arrow::after{content:"";border:5px solid transparent;border-left:7px solid var(--ink);margin-right:-2px}
+.rail{margin-top:16px;border:2px solid var(--edge);border-radius:10px;padding:10px 14px;font-size:14.5px;font-weight:600;text-align:center;background:var(--pink);color:#111}.rail.b{background:var(--panel);color:var(--ink)}
+@media(max-width:1060px){.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.head,.rk{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.flow{flex-direction:column}.flow .arrow{flex:none;height:24px;width:100%;flex-direction:column}.flow .arrow::before{width:2px;height:100%}.flow .arrow::after{border:5px solid transparent;border-top:7px solid var(--ink);margin:-2px 0 0}.track figure{flex-basis:88%}}
+@media(max-width:560px){.four{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="bannabre"><div class="wrap">
+<div class="head">
+<div>
+<h2>Bannabre turns one secondhand find into a whole outfit.</h2>
+<p class="lede">Vintage and resale are full of one-of-a-kind pieces, but they're hard to shop. Each piece is gone once it sells, it's spread across hundreds of shops, and search filters made for new clothes don't work on it. And people don't shop for "a black midi skirt". They want a whole look, and to see it on themselves first. With Bannabre, you describe a look, or add a piece you found or own, and it puts together full outfits from real listings at 180+ shops, ready to try on before you buy.</p>
+<p class="lede">I started the company in 2024. I designed the app, how its AI stylist works and the brand. When the engineer who wrote our first backend left, I taught myself to build the product, with Claude and Lovable (an AI app builder) as my coding tools.</p>
+<div class="k"><div><b>1M+</b>pieces you can style</div><div><b>180+</b>vintage and resale shops</div><div><b>29</b>countries</div></div>
+</div>
+<div class="w spec"><div class="wt"><i></i><i></i><i></i><span>about.txt</span></div><dl>
+<div><dt>Role</dt><dd>Founder, CEO and creative director, 2024 to now</dd></div>
+<div><dt>My part</dt><dd>The app and how it works, the AI stylist's behavior, the brand, the website and the content</dd></div>
+<div><dt>Built with</dt><dd>React, Python and Supabase, FashionCLIP to match pieces, Gemini for try-on, and Claude and Lovable as my coding tools</dd></div>
+<div><dt>Company</dt><dd>Hired and led a small remote team, pitched investors, got approved by eBay's and thredUP's affiliate programs, and filed a patent, a trademark and a design copyright</dd></div>
+<div><dt>Live</dt><dd><a href="https://bannabre.com">bannabre.com</a></dd></div>
+</dl></div>
+</div>
+
+<div class="gal">
+<div class="rowh"><h3>A look around bannabre.com</h3><div class="ctl2"><button type="button" id="prev" aria-label="Previous screen">&#8592;</button><button type="button" id="next" aria-label="Next screen">&#8594;</button></div></div>
+<div class="track" id="track" tabindex="0" aria-label="Screens from bannabre.com">
+<figure><div class="w"><div class="wt"><i></i><i></i><i></i><span>look_01.jpg</span></div><img src="img/outfit.webp" alt="Get the whole outfit: a look built around a suede skirt, with a receipt and two more looks" loading="lazy"></div><figcaption>Every outfit comes with a receipt, plus two more ways to wear the same piece.</figcaption></figure>
+<figure><div class="w"><div class="wt"><i></i><i></i><i></i><span>the rack</span></div><img src="img/rack.webp" alt="Pick a piece from the rack: one-of-a-kind pieces from shops around the world" loading="lazy"></div><figcaption>The rack: one-of-a-kind pieces from 180+ shops. Tap any of them to style it.</figcaption></figure>
+<figure><div class="w"><div class="wt"><i></i><i></i><i></i><span>try-on</span></div><img src="img/tryon.webp" alt="See it on you first: try-on from one photo" loading="lazy"></div><figcaption>Try on the whole outfit, or one piece, from a single photo of yourself.</figcaption></figure>
+<figure><div class="w"><div class="wt"><i></i><i></i><i></i><span>start with any piece</span></div><img src="img/anypiece.webp" alt="Start with any piece: a screenshot, your closet, a photo or the rack" loading="lazy"></div><figcaption>Start from a screenshot, a photo, your closet or the rack.</figcaption></figure>
+</div>
+</div>
+
+<div class="calls">
+<h3>Four more calls that shaped the app</h3>
+<div class="four">
+<div><h4>Your request comes first</h4><p>A request for a cyberpunk look came back as Y2K boho, because the stylist was leaning too hard on the Pinterest looks I'd given it to learn my taste. Instead of patching that one case, I made it a rule everywhere: what you ask for beats the brand, my taste and your saved style.</p></div>
+<div><h4>Something to do while you wait</h4><p>Testers told us that waiting for a look felt long. So while the stylist works, you can browse the rack and try pieces on, and a note tells you when your looks are ready.</p></div>
+<div><h4>No tech talk on the website</h4><p>Words like "AI" and "generated" stay off the website. Instead of explaining the technology, the site lets you watch a look come together.</p></div>
+<div><h4>Measure it, then trust it</h4><p>Matching struggled with real photos, so I measured how much. I tested seven AI models on 70,000 images and published what I found. It's further down this page.</p></div>
+</div>
+</div>
+
+<div class="rk">
+<div>
+<h3>Fixing the first thing new visitors see</h3>
+<p>The rack is the app's feed of pieces for sale. For new visitors, its first screen was 24 pieces from just two shops, and they weren't the pieces people come to Bannabre for. I asked for vintage that Gen Z actually wants, plus designer pieces, with no single shop taking over. The first fix spread that screen across 16 shops. Then I rebuilt the ranking around 29 style groups from current fashion research, so it doesn't just follow my own taste.</p>
+<div class="k"><div><b>2 → 16</b>shops on the first screen</div><div><b>29</b>style groups behind the ranking</div></div>
+</div>
+<figure><div class="w"><div class="wt"><i></i><i></i><i></i><span>the rack, first screen</span></div><div class="ba">
+<p><b>Now</b>24 pieces from 16 shops, 3 per shop at most</p><img src="img/rack-after.webp" width="1440" height="372" alt="The rack's first screen with the new ranking: 24 pieces from 16 shops" loading="lazy">
+</div></div></figure>
+</div>
+
+<div class="arch">
+<h3>What happens when you ask for a look</h3>
+<p>The demo at the top of this page plays out these same steps.</p>
+<div class="flow">
+<div class="node"><b>You add a piece or an idea</b><span>A photo, a screenshot or a piece from the rack, plus a few words if you like</span></div><div class="arrow"></div>
+<div class="node"><b>The stylist reads it</b><span>Claude looks at the photo and your words. Your words come first; your saved style only fills the gaps</span></div><div class="arrow"></div>
+<div class="node"><b>It plans the looks</b><span>A few different directions, each split into the pieces it needs</span></div><div class="arrow"></div>
+<div class="node key"><b>It finds every piece</b><span>An image-matching model (FashionCLIP) searches live listings from 180+ shops for each one, within your budget</span></div><div class="arrow"></div>
+<div class="node"><b>You get outfits to buy</b><span>No piece repeats across looks, and you can try any of them on</span></div>
+</div>
+<div class="rail b">Behind it: a Python service in the cloud, plus crawlers that bring in listings from 180+ shops</div>
+</div>
+</div></section>
+<style>
+.wk-cre{background:#3f7fd9 url(img/sky-top.webp) center 40%/cover no-repeat;border-top:2px solid #111;border-bottom:2px solid #111}
+.wk-cre-top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.wk-cre h2{color:#fff;text-shadow:4px 4px 0 #111;font-size:clamp(40px,5vw,78px);line-height:.94;letter-spacing:-.045em;max-width:11ch}
+.wk-reels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2.6vw,36px);margin-top:clamp(30px,4vw,54px);padding-bottom:30px}
+.wk-reel{position:relative;margin:0}
+.wk-reel:nth-child(odd){rotate:-2deg}.wk-reel:nth-child(even){rotate:2deg;margin-top:30px}
+.wk-cre3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:clamp(40px,5vw,64px)}
+.wk-cre3 div{background:#fff;color:#111;border:2px solid #111;border-radius:14px;box-shadow:6px 6px 0 #111;padding:14px 17px;font-size:15px;line-height:1.5}
+.wk-cre3 b{display:block;font-family:'Archivo',sans-serif;font-weight:900;font-stretch:125%;font-size:18px;line-height:1.1;letter-spacing:-.02em;margin-bottom:6px}
+@media (max-width:900px){.wk-reels{grid-template-columns:repeat(2,minmax(0,1fr))}.wk-cre3{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band wk-cre" id="creative"><div class="wrap">
+<div class="wk-cre-top"><h2>Reels, runway and the website.</h2>
+<p class="wk-sub">Bannabre also sells vintage on Depop, the resale app, and our pieces get reels like these. They come from a template system I built: give it a piece's photo, price and link, and it renders a 12-second reel in the Bannabre look.</p></div>
+<div class="wk-reels">
+<figure class="wk-phone wk-reel"><video data-src="img/reels/leopard_bomber.mp4" poster="img/reels/leopard_bomber.webp" muted loop playsinline preload="none" aria-label="Reel: found, a leopard faux fur bomber for $34"></video><figcaption>leopard bomber, $34</figcaption></figure>
+<figure class="wk-phone wk-reel"><video data-src="img/reels/corduroy_jacket.mp4" poster="img/reels/corduroy_jacket.webp" muted loop playsinline preload="none" aria-label="Reel: found, a corduroy jacket for $18"></video><figcaption>corduroy jacket, $18</figcaption></figure>
+<figure class="wk-phone wk-reel"><video data-src="img/reels/black_fur_jacket.mp4" poster="img/reels/black_fur_jacket.webp" muted loop playsinline preload="none" aria-label="Reel: found, a black fur jacket for $48"></video><figcaption>black fur jacket, $48</figcaption></figure>
+<figure class="wk-phone wk-reel"><video data-src="img/reels/taupe_fur_vest.mp4" poster="img/reels/taupe_fur_vest.webp" muted loop playsinline preload="none" aria-label="Reel: found, a taupe faux fur vest for $45"></video><figcaption>taupe fur vest, $45</figcaption></figure>
+</div>
+<div class="wk-cre3">
+<div><b>bannabre.com</b>I led the redesign, from the first proposals to the version that went live in December 2026, on desktop and phone.</div>
+<div><b>New York Fashion Week</b>The fashion brand Cult Gaia invited me to its Spring/Summer 2027 show. I covered it from the front row, Shopbop, the online fashion store, put my outfit in its reel from the show, and my own reel of it passed 23,000 views.</div>
+<div><b>40+ reels</b>Reels for our Depop listings, breakdowns of runway shows, and posts for our launch.</div>
+</div>
+</div></section>
+<script>
+(()=>{const vs=[...document.querySelectorAll('.wk-reel video')];if(!vs.length)return;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){if(!v.src&&v.dataset.src){v.src=v.dataset.src}if(!reduce){const p=v.play();if(p&&p.catch)p.catch(()=>{})}}else{try{v.pause()}catch(_){}}}),{threshold:.35});
+vs.forEach(v=>io.observe(v));})();
+</script>
+
+<style>
+.sys{background:var(--panel)}
+.tn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,3vw,40px);margin-top:clamp(32px,4vw,48px)}
+.tng{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-content:start}
+.tl{grid-column:1/-1;font:800 18px/1.25 'Archivo',sans-serif;font-stretch:112%;padding-bottom:10px;border-bottom:2px solid var(--ink)}
+.tng figure{margin:0}.tng .ph2{border:2px solid var(--edge);border-radius:22px;overflow:hidden;background:#fff;box-shadow:4px 4px 0 var(--edge)}
+.tng img{width:100%;aspect-ratio:3/5;object-fit:cover;object-position:top}
+.tng figcaption{font-size:14px;color:var(--soft);margin-top:10px;line-height:1.45}.tng figcaption b{display:block;color:var(--ink);font-size:15px}
+.parts{margin-top:clamp(44px,5vw,64px)}.parts>p{font-size:16px;color:var(--soft);margin-top:8px;max-width:40em}
+.sysg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr);gap:24px;margin-top:22px;align-items:start}
+.sw{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:14px}
+.s{border:2px solid #111;border-radius:10px;overflow:hidden;background:#fff;color:#111}.s::before{content:"";display:block;height:62px;background:var(--c);border-bottom:2px solid #111}
+.s.sky::before{background:#3f7fd9 url(img/sky-swatch.webp) center/cover}.s b{display:block;padding:7px 9px 0;font-size:14px}.s code{display:block;padding:0 9px 8px;font:13px 'Courier Prime',monospace;color:#555}
+.ty{display:grid;padding:4px 18px 10px}.ty>div{padding:14px 0;border-bottom:1.5px dashed var(--line)}.ty>div:last-child{border:0}.ty small{display:block;margin-top:6px;font-size:13px;color:var(--soft)}
+.t1{font:900 32px/1 'Archivo',sans-serif;font-stretch:125%;letter-spacing:-.04em}.t2{font-size:17px}.t3{font:15px 'Courier Prime',monospace}.t4{font:20px 'Silkscreen',monospace}
+.cp{display:grid;gap:18px;padding:18px}.cp .row{display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+.fold{display:grid;justify-items:center;gap:4px;font:13px 'Silkscreen',monospace;text-transform:lowercase}.fold svg{width:58px}
+.pill{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:3px solid #111;border-radius:999px;background:#fff;color:#111;box-shadow:4px 5px 0 #111;font:900 17px 'Archivo',sans-serif;font-stretch:125%;letter-spacing:-.03em}
+.tab{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border:2px solid #111;border-radius:999px;background:#fff;color:#111;box-shadow:2px 3px 0 #111;font:600 14px 'Host Grotesk',sans-serif}
+.cp .tg{position:static;display:inline-block}.mini{font:14px/1.35 'Courier Prime',monospace;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px;padding:8px 10px;border:1.5px dashed #999;background:#fff;color:#111;border-radius:6px}
+.rules{margin-top:clamp(40px,5vw,60px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:clamp(24px,4vw,52px);align-items:start}
+.rules ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px}
+.rules li{padding:14px 0;border-top:2px solid var(--ink);font:800 clamp(18px,1.6vw,22px)/1.2 'Archivo',sans-serif;font-stretch:112%;letter-spacing:-.02em}.rules li span{display:block;margin-top:6px;font:15px/1.5 'Host Grotesk',sans-serif;color:var(--soft);letter-spacing:0}
+@media(max-width:1060px){.sysg{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.sysg>.w:nth-child(2){grid-column:1/-1;grid-row:1}}
+@media(max-width:760px){.tn,.sysg,.rules,.rules ul{grid-template-columns:minmax(0,1fr)}.sysg>.w:nth-child(2){grid-column:auto;grid-row:auto}}
+</style>
+<section class="band sys" id="design"><div class="wrap">
+<h2>Bannabre's design system</h2>
+<p class="lede">The look started on our Instagram, made with our first designer under my direction: a grainy sky, Windows 95 windows and pink stars. I turned it into a system that runs the app, the website and our posts.</p>
+
+<div class="parts">
+<h3>The parts it's made from</h3>
+<p>The colors, type and pieces I use across the website, the app and our posts. This page is built from them too.</p>
+<div class="sysg">
+<div class="w"><div class="wt"><i></i><i></i><i></i><span>color</span></div><div class="sw">
+<div class="s sky"><b>Sky</b><code>photo grain, #3F7FD9</code></div>
+<div class="s" style="--c:#FFC6E3"><b>Window pink</b><code>#FFC6E3</code></div>
+<div class="s" style="--c:#FF8CC6"><b>Folder pink</b><code>#FF8CC6</code></div>
+<div class="s" style="--c:#FF6FB5"><b>Hot pink</b><code>#FF6FB5</code></div>
+<div class="s" style="--c:#111"><b>Ink</b><code>#111111</code></div>
+<div class="s" style="--c:#F3F3F1"><b>Flat-lay</b><code>#F3F3F1</code></div>
+</div></div>
+<div class="w"><div class="wt"><i></i><i></i><i></i><span>type on the website</span></div><div class="ty">
+<div><p class="t1">get the whole outfit.</p><small>Archivo, extra wide and black: headlines, always lowercase</small></div>
+<div><p class="t2">every piece is one of a kind, with its price and the shop that has it.</p><small>Host Grotesk: everything you read</small></div>
+<div><p class="t3">(02) cream cowl neck top &nbsp;&nbsp;$28</p><small>Courier Prime: receipts</small></div>
+<div><p class="t4">depop finds</p><small>Silkscreen: window titles and folders</small></div>
+</div></div>
+<div class="w"><div class="wt"><i></i><i></i><i></i><span>pieces</span></div><div class="cp">
+<div class="row"><div class="fold"><svg viewBox="0 0 64 50" aria-hidden="true"><path d="M3 9 a4 4 0 0 1 4-4 h17 l6 6 h27 a4 4 0 0 1 4 4 v28 a4 4 0 0 1-4 4 H7 a4 4 0 0 1-4-4z" fill="#FF8CC6" stroke="#111" stroke-width="2.5"/><path d="M3 17 h58" stroke="#111" stroke-width="2"/></svg>depop finds</div><div class="fold"><svg viewBox="0 0 64 50" aria-hidden="true"><path d="M3 9 a4 4 0 0 1 4-4 h17 l6 6 h27 a4 4 0 0 1 4 4 v28 a4 4 0 0 1-4 4 H7 a4 4 0 0 1-4-4z" fill="#FF8CC6" stroke="#111" stroke-width="2.5"/><path d="M3 17 h58" stroke="#111" stroke-width="2"/></svg>my closet</div><span class="tg">(01)</span></div>
+<div class="row"><span class="pill">join the beta</span></div>
+<div class="row"><span class="tab">For You</span><span class="tab">Exclusive Drops</span></div>
+<div class="mini"><b>(05)</b><span>gold knot earrings</span><b>$24</b></div>
+</div></div>
+</div>
+</div>
+
+<div class="rules"><h3>My house rules</h3><ul>
+<li>What you ask for always wins.<span>Over the brand, my own taste and anyone's saved style.</span></li>
+<li>Go wide.<span>Wide, bold type reads as fashion, so headlines and main buttons go wide.</span></li>
+<li>Lowercase.<span>Brand copy is always lowercase.</span></li>
+<li>One pink star per post.<span>At most.</span></li>
+<li>Real photos only.<span>Runway posts use the show's own photos, never recycled cutouts.</span></li>
+<li>No bows.<span>I turned down a dainty pearls-and-bows version of the app. Bannabre stays Y2K.</span></li>
+</ul></div>
+</div></section>
+
+<style>
+.site{margin:0}.site .w img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:top}
+.cgrid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:center;margin-top:clamp(32px,4vw,48px)}
+.clist{display:grid;gap:20px}.clist div{border-top:2px solid var(--ink);padding-top:12px;font-size:16px;color:var(--soft)}.clist b{display:block;font:900 24px/1.15 'Archivo',sans-serif;font-stretch:112%;letter-spacing:-.02em;color:var(--ink)}
+@media(max-width:900px){.cgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+
+<style>
+.res{background:var(--blue);color:#fff}.res .lede{color:rgba(255,255,255,.86)}.res .spec{color:var(--ink)}
+.chartw{margin-top:clamp(36px,4vw,52px)}.chart{padding:18px clamp(14px,2.4vw,26px) 14px;color:var(--ink)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px;color:var(--soft);margin-bottom:16px}.legend i{display:inline-block;width:13px;height:13px;border-radius:50%;margin-right:7px;vertical-align:-1px}
+.crow,.axis{display:grid;grid-template-columns:11.5em minmax(0,1fr) 3.6em;gap:14px;align-items:center}.crow{padding:12px 0 8px;border-bottom:1px solid var(--line);font-size:15px}
+.crow .t{position:relative;height:24px}.crow .t::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:1px dashed var(--line)}
+.seg{position:absolute;top:calc(50% - 3px);height:6px;background:var(--pink);border-radius:3px}
+.dot{position:absolute;top:50%;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%}.dot.real{background:var(--sky)}.dot.cat{background:var(--win);border:2.5px solid var(--ink)}
+.v{position:absolute;top:-19px;font-size:13px;color:var(--soft);white-space:nowrap;transform:translateX(-50%)}
+.crow .g{font:900 16px 'Archivo',sans-serif;font-stretch:112%;text-align:right;white-space:nowrap;color:#e0368a}
+.axis{font-size:13px;color:var(--soft);padding-top:6px}.axis div{position:relative;height:16px}.axis span{position:absolute;transform:translateX(-50%)}
+.findings{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 36px;margin-top:clamp(36px,4vw,52px)}
+.findings div{border-top:2px solid rgba(255,255,255,.9);padding-top:14px;font-size:16px;color:rgba(255,255,255,.88)}.findings b{display:block;color:#fff;font:800 18px/1.25 'Archivo',sans-serif;font-stretch:112%;margin-bottom:6px}.findings a{color:#fff;font-weight:700}
+@media(max-width:900px){.findings{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:600px){.findings{grid-template-columns:minmax(0,1fr)}.crow,.axis{grid-template-columns:7.4em minmax(0,1fr) 3em;gap:10px}.crow{font-size:13.5px}}
+</style>
+<section class="band res" id="research"><div class="wrap">
+<div class="head">
+<div>
+<h2>AI image search is much worse with real photos.</h2>
+<p class="lede">Shoppers search with photos they took themselves, but fashion AI models are usually tested on clean shop photos. I wanted to know how big that gap really is. In my paper, The Photo Gap, I tested seven public models on 47,434 real photos and 22,669 shop images, then ran the same searches with a shop photo of each garment.</p>
+</div>
+<div class="w spec"><div class="wt"><i></i><i></i><i></i><span>paper.txt</span></div><dl>
+<div><dt>Role</dt><dd>Sole author. I designed the study and ran everything.</dd></div>
+<div><dt>Data</dt><dd>70,103 images from DeepFashion, a public research set of shopper and shop photos</dd></div>
+<div><dt>Paper</dt><dd><a href="https://arxiv.org/abs/2611.41388">arXiv 2611.41388</a>, 2026</dd></div>
+<div><dt>Code</dt><dd><a href="https://github.com/reemmohanty16/resale-retrieval-bench">Open source on GitHub</a></dd></div>
+</dl></div>
+</div>
+<div class="w chartw"><div class="wt"><i></i><i></i><i></i><span>how often the right item shows up in the top 10</span></div><div class="chart">
+<div class="legend"><span><i style="background:var(--win);border:2.5px solid var(--ink)"></i>Searching with a shop photo</span><span><i style="background:var(--sky)"></i>Searching with a real photo</span><span><i style="background:var(--pink)"></i>The gap, in points</span></div>
+<div id="rows2"></div>
+<div class="axis"><div></div><div id="ax"></div><div></div></div>
+</div></div>
+<div class="findings">
+<div><b>Even the best model loses a third</b>Marqo-FashionSigLIP keeps 67% of its accuracy on real photos. DINOv2 keeps just 18%.</div>
+<div><b>Fashion training isn't everything</b>SigLIP, a general model, does about as well as the fashion-trained Marqo-FashionCLIP.</div>
+<div><b>Bigger barely helps</b>CLIP's large model beats its small one by just 1.7 points on the top result.</div>
+<div><b>Pants are the hardest</b>Every model finds pants and jeans about half as often as tops and dresses.</div>
+<div><b>Cropping helps a little</b>Cropping the photo to the garment wins back about a quarter of the gap.</div>
+<div><b>Read it or rerun it</b>The paper is on <a href="https://arxiv.org/abs/2611.41388">arXiv</a>, and the code is <a href="https://github.com/reemmohanty16/resale-retrieval-bench">on GitHub</a> for anyone to run.</div>
+</div>
+</div></section>
+
+<style>
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(28px,4vw,56px);padding-block:clamp(36px,4vw,52px);border-top:2px solid var(--ink);align-items:start}
+.hgrid:first-of-type{margin-top:clamp(32px,4vw,48px)}
+.hgrid p{margin-top:12px;font-size:16px;color:var(--soft)}.hgrid p strong{color:var(--ink);font-weight:700}
+.dia{background:var(--panel);border:2px solid var(--edge);border-radius:14px;padding:clamp(16px,2.4vw,26px)}
+.vf{display:grid}.vf .arrow{flex:none;height:22px;width:100%;flex-direction:column}.vf .arrow::before{width:2px;height:100%}.vf .arrow::after{border:5px solid transparent;border-top:7px solid var(--ink);margin:-2px 0 0}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}.node.dash{border-style:dashed;box-shadow:none}
+.g10{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin-top:8px}.g10 i{aspect-ratio:1;border-radius:3px;background:rgba(255,255,255,.88)}
+.srcs{display:grid;grid-template-columns:repeat(11,1fr);gap:4px;margin-top:8px}.srcs i{height:12px;border-radius:3px;background:var(--line)}
+.pans{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}.pans i{font-style:normal;font-size:13px;padding:2px 8px;border-radius:6px;background:var(--panel);border:1px solid var(--line)}
+.plist div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:15px 0;border-top:1px solid var(--line);font-size:16px;color:var(--soft)}.plist b{color:var(--ink)}
+.plist em{font:900 20px 'Archivo',sans-serif;font-stretch:112%;font-style:normal;color:var(--ink);white-space:nowrap}
+@media(max-width:900px){.hgrid{grid-template-columns:minmax(0,1fr)}}@media(max-width:600px){.split,.plist div{grid-template-columns:minmax(0,1fr)}.plist div{gap:2px}.plist em{order:-1}}
+</style>
+<section class="band" id="hearst"><div class="wrap">
+<h2>At Hearst, I design and build AI tools for a 60-person infrastructure team.</h2>
+<p class="lede">I've been the technical project manager for AI programs at Hearst Technology Services since 2025. I sit down with the infrastructure leaders to work out what they need, design the tool, build it, and hand it to the team that will run it.</p>
+
+<div class="hgrid">
+<div>
+<h3>A Claude agent that shows its work</h3>
+<p>Finding out who reports to whom, or who holds which software license, used to take an IT ticket and someone pulling data by hand. It didn't help that there were over <strong>1,400 different job titles</strong>. So I built an agent anyone can ask in plain English. It answers with 10 queries I designed, and only writes its own read-only SQL as a last resort.</p>
+<p>Every answer comes with a table you can download and a <strong>"What the AI did"</strong> panel showing exactly which lookups ran, so people can check the answer instead of just trusting it. It's locked down enough for Hearst's regulated divisions.</p>
+<div class="k"><div><b>25,000+</b>employee records</div><div><b>125,000+</b>license records</div><div><b>10</b>queries I designed</div></div>
+<p>Hearst's cloud engineering team runs it now.</p>
+</div>
+<div class="dia"><div class="vf">
+<div class="node"><b>A question in plain English</b><span>"Who reports to this director, and which licenses do they hold?"</span></div><div class="arrow"></div>
+<div class="node"><b>Okta sign-in</b><span>Only signed-in staff can ask</span></div><div class="arrow"></div>
+<div class="split"><div class="node key"><b>10 queries I designed</b><span>The agent tries these first</span><div class="g10"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="node dash"><b>Read-only SQL</b><span>Only as a last resort</span></div></div><div class="arrow"></div>
+<div class="node"><b>An answer you can check</b><span>Plain English, a table to download, and "What the AI did"</span></div>
+</div><div class="rail b">Every question is saved to an audit log</div></div>
+</div>
+
+<div class="hgrid">
+<div>
+<h3>One live page for 110+ programs, built in under 3 weeks</h3>
+<p>Leaders had no single, trusted view of how their 110+ programs were going. Someone pieced it together by hand from 11 Jira projects. I talked to them about what they needed and designed one page with five panels, from team health to a list you can filter. It pulls from Jira every day, updates itself in Confluence and flags risks using <strong>rules I wrote</strong>.</p>
+<div class="k"><div><b>110+</b>programs</div><div><b>11</b>teams</div><div><b>0</b>manual updates</div></div>
+<p>It showed that one team was short on people, which leadership then made a priority, and other PMs now use it as their model.</p>
+</div>
+<div class="dia"><div class="vf">
+<div class="node"><b>11 Jira projects</b><span>One per team</span><div class="srcs"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="arrow"></div>
+<div class="node"><b>A daily pull</b><span>Nobody pieces the status together by hand</span></div><div class="arrow"></div>
+<div class="node key"><b>Rules I wrote</b><span>Flag risks and decisions automatically</span></div><div class="arrow"></div>
+<div class="node"><b>One live Confluence page</b><div class="pans"><i>Team health</i><i>Milestones</i><i>Decisions</i><i>Risk register</i><i>Filterable list</i></div></div>
+</div></div>
+</div>
+
+<div class="plist">
+<div><span><b>AI bots program.</b> I run the program for eight AI agents across four teams, from the first request to production, including the steering meetings and the weekly update to our VP.</span><em>8 agents</em></div>
+<div><span><b>Utilization report.</b> A 150-tab spreadsheet is now a Python script that builds the report and emails it to 17 people every Tuesday, with no manual work.</span><em>8+ hrs saved a week</em></div>
+<div><span><b>2027 planning.</b> Mapping which teams depend on which across our two cloud teams, tied to next year's goals.</span><em>2027</em></div>
+<div><span><b>Audit fixes.</b> Coordinating fixes with the owners at more than 20 Hearst businesses.</span><em>20+ businesses</em></div>
+<div><span><b>Automation goal.</b> I showed that 41% of 10,194 support tickets follow patterns we could automate.</span><em>41%</em></div>
+</div>
+</div></section>
+
+<style>
+.early{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:32px}.early>div{border-top:2px solid var(--ink);padding-top:14px;font-size:16px;color:var(--soft)}
+.early h4{font-size:21px;font-weight:800;color:var(--ink)}.early .r{font-size:14px;margin:4px 0 8px}@media(max-width:900px){.early{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" style="background:var(--panel)"><div class="wrap">
+<h2>Before this</h2>
+<div class="early">
+<div><h4>SunPower</h4><p class="r">Design engineer, then product owner, 2021 to 2023</p>I owned B2B solar software for a $1.8B+ business with 50,000+ customers. What customers told us shaped the roadmap, which cut churn by 25% ($2.3M in revenue kept) and escalations by 30%.</div>
+<div><h4>Sunrun</h4><p class="r">System design engineer, 2021</p>Ranked #2 of 50+ engineers. I built a tool that automated bills of materials and grew the sales pipeline by 15% ($450K+).</div>
+<div><h4>Outlier (Scale AI)</h4><p class="r">AI data specialist, 2023 to 2024</p>I reviewed 500+ answers from GPT-4 and Claude and flagged where they went wrong, to help improve the models.</div>
+</div>
+</div></section>
+
+<style>
+footer{position:relative;isolation:isolate;padding:clamp(120px,14vw,200px) max(5vw,16px) clamp(48px,6vw,80px)}
+footer::before{content:"";position:absolute;inset:0;z-index:-2;background:#3f7fd9 url(img/sky-end.webp) center bottom/cover no-repeat;filter:var(--skyf)}
+footer::after{content:"";position:absolute;inset:0 0 auto;height:40%;z-index:-1;background:linear-gradient(var(--fade),transparent)}
+.fg{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:end;max-width:1240px;margin:0 auto}
+footer h2{color:#fff;font-size:clamp(40px,6vw,80px);text-shadow:4px 4px 0 #111}
+footer .ed{margin-top:18px;max-width:34em;background:var(--win);border:2px solid var(--edge);border-radius:14px;box-shadow:6px 6px 0 var(--edge);padding:16px 18px;font-size:15.5px}
+.links a{display:flex;justify-content:space-between;gap:16px;padding:13px 18px;border-bottom:1.5px dashed var(--line);text-decoration:none;font-size:16px}.links a:last-child{border:0}.links span{color:var(--soft);font-size:14px}.links a:hover{background:var(--pink);color:#111}
+footer small{display:block;max-width:1240px;margin:40px auto 0;color:#fff;font-size:14px;text-shadow:1px 1px 0 #111}
+@media(max-width:900px){.fg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer id="contact">
+<div class="fg">
+<div><h2>Let's talk.</h2>
+<p class="ed">B.S. in Mechanical Engineering, University of California San Diego. Certified Scrum Product Owner and ScrumMaster.</p></div>
+<div class="w links"><div class="wt"><i></i><i></i><i></i><span>contact.txt</span></div>
+<a href="mailto:reemmohanty16@gmail.com">reemmohanty16@gmail.com<span>Email</span></a>
+<a href="https://linkedin.com/in/reemmohanty">linkedin.com/in/reemmohanty<span>LinkedIn</span></a>
+<a href="https://bannabre.com">bannabre.com<span>Bannabre</span></a>
+<a href="Reem-Mohanty-Resume.pdf">Resume<span>PDF</span></a>
+</div>
+</div>
+<small>Reem Mohanty, New York</small>
+</footer>
+
+<script>
+{
+const P={skirt:['brown suede mini skirt','depop, london',0],cowl:['cream cowl neck top','thrift shop, berlin',28],slouch:['slouchy suede boots','consignment, new york',95],stone:['suede top-handle bag','luxury resale, singapore',120],knots:['gold knot earrings','vintage shop, tokyo',24],
+sweetheart:['black sweetheart top','vintage shop, paris',32],flats:['black ballet flats','thrift shop, berlin',45],quilted:['black quilted shoulder bag','consignment, new york',110],pendant:['gold pendant necklace','vintage shop, tokyo',26],
+vest:['black tailored vest','thrift shop, london',38],tallboots:['black knee boots','consignment, new york',120],bucklebag:['brown buckle shoulder bag','luxury resale, singapore',85],huggies:['gold huggie hoops','vintage shop, tokyo',30]};
+const SK=['skirt',4,39,46,2];
+const LK=[{n:'brunch on sunday',c:5,it:[['cowl',8,3,38,1,'top'],['slouch',10,68,31,3,'shoes'],['stone',57,48,37,3,'bag'],['knots',63,22,21,3,'jewelry']]},
+{n:'dinner on friday',c:5,it:[['sweetheart',8,5,38,1,'top'],['flats',12,69,27,3,'shoes'],['quilted',59,40,34,3,'bag'],['pendant',63,6,25,3,'jewelry']]},
+{n:'gallery on thursday',c:4,it:[['vest',10,2,34,1,'top'],['tallboots',62,40,29,3,'shoes'],['bucklebag',6,66,36,3,'bag'],['huggies',63,14,24,3,'jewelry']]}];
+const $=id=>document.getElementById(id);
+const fl=$('fl'),rows=$('rows'),log=$('log'),dirs=$('dirs'),pp=$('pp'),stage=$('stage');
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const pad=n=>String(n).padStart(2,'0');
+const pcs={};
+const mk=([k,x,y,w,z])=>{const d=document.createElement('div');d.className='pc';d.style.cssText=`left:${x}%;top:${y}%;width:${w}%;z-index:${z}`;d.innerHTML=`<img src="img/p/${k}.webp" alt=""><span class="tg"></span>`;fl.appendChild(d);return d};
+pcs.skirt=mk(SK);pcs.skirt.querySelector('.tg').textContent='(01)';
+LK.forEach(L=>L.it.forEach(a=>{pcs[a[0]]=mk(a)}));
+dirs.innerHTML=LK.map((L,i)=>`<button type="button" data-i="${i}" aria-pressed="false">${L.n}</button>`).join('');
+const T=[];let cur=0,auto=!RM,vis=true,pend=false,started=false;
+const later=(ms,f)=>{T.push(setTimeout(f,ms))};
+const stop=()=>{T.forEach(clearTimeout);T.length=0};
+const line=(v,t,base)=>{const li=document.createElement('li');if(base)li.dataset.base='1';const b=document.createElement('b');b.textContent=v;const s=document.createElement('span');s.textContent=t;li.append(b,s);log.appendChild(li)};
+const BASE=[['read','your request comes first'],['pin','your skirt stays in every look'],['plan','3 different directions']];
+const REQ='style my suede mini skirt three ways';
+const base=()=>{if(!log.querySelector('[data-base]')){stop();$('req').textContent=REQ;BASE.forEach(s=>line(s[0],s[1],1));pcs.skirt.classList.add('on');started=true}};
+function steps(i){const L=LK[i];const s=[['look',`${pad(i+1)} of 03, ${L.n}`],['needs','a top, shoes, a bag, jewelry'],['search','live pieces from 180+ shops']];
+L.it.forEach(a=>s.push(['',`${a[5]} → ${P[a[0]][0]}`]));s.push(['check','no piece repeats across looks'],['done',`5 pieces, 5 shops, ${L.c} countries`]);return s}
+function setup(i){
+cur=i;const L=LK[i];
+dirs.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i?'true':'false'));
+$('lkname').textContent=`look_${pad(i+1)}.jpg`;$('rlook').textContent=`look ${pad(i+1)}, ${L.n}`;
+LK.forEach(M=>M.it.forEach(a=>pcs[a[0]].classList.remove('on')));
+L.it.forEach((a,j)=>{pcs[a[0]].querySelector('.tg').textContent=`(${pad(j+2)})`});
+const R=[['skirt']].concat(L.it);
+rows.innerHTML=R.map((a,j)=>{const p=P[a[0]];return `<div class="rl"><b>(${pad(j+1)})</b><span>${p[0]}<small>${p[1]}</small></span><b>${j?'$'+p[2]:'your piece'}</b></div>`}).join('');
+$('rtot').textContent='$'+L.it.reduce((t,a)=>t+P[a[0]][2],0);$('rn').textContent=`5 pieces from 5 shops in ${L.c} countries.`;
+$('rt').classList.remove('on');$('rn').classList.remove('on');
+log.querySelectorAll('li:not([data-base])').forEach(li=>li.remove());
+}
+function showAll(i){setup(i);LK[i].it.forEach(a=>pcs[a[0]].classList.add('on'));rows.querySelectorAll('.rl').forEach(r=>r.classList.add('on'));$('rt').classList.add('on');$('rn').classList.add('on');steps(i).forEach(s=>line(s[0],s[1]))}
+function run(i){
+stop();setup(i);const L=LK[i];const st=steps(i);const rl=rows.querySelectorAll('.rl');rl[0].classList.add('on');
+let t=0;const add=(ms,f)=>{t+=ms;later(t,f)};
+add(150,()=>line(...st[0]));add(400,()=>line(...st[1]));add(400,()=>line(...st[2]));
+L.it.forEach((a,j)=>add(500,()=>{line(...st[3+j]);pcs[a[0]].classList.add('on');rl[j+1].classList.add('on')}));
+add(500,()=>line(...st[7]));add(400,()=>{line(...st[8]);$('rt').classList.add('on');$('rn').classList.add('on')});
+add(5200,()=>{if(!auto)return;if(!vis){pend=true;return}run((cur+1)%LK.length)});
+}
+function intro(){
+started=true;const req=$('req');req.textContent='';let n=0;
+const ty=()=>{req.textContent=REQ.slice(0,++n);if(n<REQ.length)later(38,ty);else{later(300,()=>{line(...BASE[0],1)});later(700,()=>{line(...BASE[1],1);pcs.skirt.classList.add('on')});later(1100,()=>{line(...BASE[2],1)});later(1500,()=>run(0))}};
+ty();
+}
+dirs.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;auto=false;pp.textContent='Play';pp.setAttribute('aria-pressed','true');base();RM?showAll(+b.dataset.i):run(+b.dataset.i)});
+pp.addEventListener('click',()=>{auto=!auto;pp.textContent=auto?'Pause':'Play';pp.setAttribute('aria-pressed',auto?'false':'true');if(auto&&!RM){base();run((cur+1)%LK.length)}});
+if(RM){base();showAll(0);pp.hidden=true;$('dirnote').textContent='Pick one of the three looks'}
+else{const io=new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis&&!started)intro();else if(vis&&pend&&auto){pend=false;run((cur+1)%LK.length)}},{threshold:.25});io.observe(stage)}
+const data=[["Marqo-FashionSigLIP",75.698,50.515],["Marqo-FashionCLIP",68.927,39.985],["SigLIP ViT-B/16",72.358,39.765],["FashionCLIP",63.704,24.01],["CLIP ViT-L/14",49.312,14.15],["DINOv2 ViT-B/14",55.688,10.24],["CLIP ViT-B/32",45.83,10.16]];
+const MAX=80,pc=v=>(v/MAX*100).toFixed(2);
+$('rows2').innerHTML=data.map(([n,c,r])=>`<div class="crow"><div>${n}</div><div class="t"><div class="seg" style="left:${pc(r)}%;width:${(pc(c)-pc(r)).toFixed(2)}%"></div><div class="dot real" style="left:${pc(r)}%"></div><span class="v" style="left:${pc(r)}%">${r.toFixed(1)}</span><div class="dot cat" style="left:${pc(c)}%"></div><span class="v" style="left:${pc(c)}%">${c.toFixed(1)}</span></div><div class="g">−${Math.round(c-r)}</div></div>`).join('');
+$('ax').innerHTML=[0,20,40,60,80].map(t=>`<span style="left:${pc(t)}%">${t}</span>`).join('');
+const tr=$('track');const step=d=>{const f=tr.querySelector('figure');tr.scrollBy({left:d*(f?f.getBoundingClientRect().width+22:300),behavior:RM?'auto':'smooth'})};
+$('prev').addEventListener('click',()=>step(-1));$('next').addEventListener('click',()=>step(1));
+tr.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+}
+</script>
+</body>
+</html>
