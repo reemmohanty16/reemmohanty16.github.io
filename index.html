@@ -457,17 +457,22 @@ vs.forEach(v=>io.observe(v));})();
 .pans{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}.pans i{font-style:normal;font-size:13px;padding:2px 8px;border-radius:6px;background:var(--panel);border:1px solid var(--line)}
 .plist div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:15px 0;border-top:1px solid var(--line);font-size:16px;color:var(--soft)}.plist b{color:var(--ink)}
 .plist em{font:900 20px 'Archivo',sans-serif;font-stretch:112%;font-style:normal;color:var(--ink);white-space:nowrap}
+.waf{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(16px,2.6vw,30px);align-items:center;background:var(--win);border:2px solid var(--edge);border-radius:12px;box-shadow:4px 4px 0 var(--edge);padding:clamp(14px,2vw,20px)}
+.wg{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px}.wg i{aspect-ratio:1;border-radius:3px;background:#dcdfe7}.wg i.on{background:#2f68c8}
+.wl b{display:block;font:900 clamp(54px,6.4vw,84px)/.9 'Archivo',sans-serif;font-stretch:112%;letter-spacing:-.04em;color:#2f68c8}.wl>span{display:block;margin-top:10px;font-size:15px;line-height:1.4;color:var(--soft);text-wrap:balance}
+.wkey{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:14px;font-size:13.5px;color:var(--soft)}.wkey i{display:inline-block;width:11px;height:11px;border-radius:3px;background:#2f68c8;margin-right:6px;vertical-align:-1px}.wkey i.o{background:#dcdfe7}
+@media(max-width:600px){.waf{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:900px){.hgrid{grid-template-columns:minmax(0,1fr)}}@media(max-width:600px){.split,.plist div{grid-template-columns:minmax(0,1fr)}.plist div{gap:2px}.plist em{order:-1}}
 </style>
 <section class="band" id="hearst"><div class="wrap">
-<h2>At Hearst, I design and build AI tools for a 60-person infrastructure team.</h2>
-<p class="lede">I've been the technical project manager for AI programs at Hearst Technology Services since 2025. I sit down with the infrastructure leaders to work out what they need, design the tool, build it, and hand it to the team that will run it.</p>
+<h2>At Hearst, I design and build AI tools for the infrastructure team that supports 360+ businesses.</h2>
+<p class="lede">Hearst is the company behind Harper's BAZAAR, Esquire and Fitch Ratings. I've been the technical project manager for AI programs on that 60-person team since 2025. I work with executives to figure out what they need, then I design the tool, build it, and hand it to the team that will run it.</p>
 
 <div class="hgrid">
 <div>
 <h3>A Claude agent that shows its work</h3>
-<p>Finding out who reports to whom, or who holds which software license, used to take an IT ticket and someone pulling data by hand. It didn't help that there were over <strong>1,400 different job titles</strong>. So I built an agent anyone can ask in plain English. It answers with 10 queries I designed, and only writes its own read-only SQL as a last resort.</p>
-<p>Every answer comes with a table you can download and a <strong>"What the AI did"</strong> panel showing exactly which lookups ran, so people can check the answer instead of just trusting it. It's locked down enough for Hearst's regulated divisions.</p>
+<p>Finding out who reports to whom, or who holds which software license, used to take an IT ticket and someone pulling data by hand. It didn't help that there were over <strong>1,400 different job titles</strong>. So I built an agent anyone can ask in plain English, and it answers in seconds. It uses 10 queries I designed, and only writes its own read-only SQL as a last resort.</p>
+<p>Every answer comes with a table you can download and a <strong>"What the AI did"</strong> panel showing exactly which lookups ran, so people can check the answer instead of just trusting it. It's locked down enough to use in Hearst's regulated businesses too, like Fitch and Hearst Health.</p>
 <div class="k"><div><b>25,000+</b>employee records</div><div><b>125,000+</b>license records</div><div><b>10</b>queries I designed</div></div>
 <p>Hearst's cloud engineering team runs it now.</p>
 </div>
@@ -481,8 +486,9 @@ vs.forEach(v=>io.observe(v));})();
 
 <div class="hgrid">
 <div>
-<h3>One live page for 110+ programs, built in under 3 weeks</h3>
-<p>Leaders had no single, trusted view of how their 110+ programs were going. Someone pieced it together by hand from 11 Jira projects. I talked to them about what they needed and designed one page with five panels, from team health to a list you can filter. It pulls from Jira every day, updates itself in Confluence and flags risks using <strong>rules I wrote</strong>.</p>
+<h3>The CTO's 110+ programs on one live page, built in under 3 weeks</h3>
+<p>Leaders had no single view of how those programs were going, so someone pieced it together by hand from 11 Jira projects. I talked to them about what they needed and designed one page with five panels, from team health to a list you can filter.</p>
+<p>It pulls from Jira every day and updates itself in Confluence. It flags risks using <strong>rules I wrote</strong>: a date slipping, work marked red or blocked, anything overdue.</p>
 <div class="k"><div><b>110+</b>programs</div><div><b>11</b>teams</div><div><b>0</b>manual updates</div></div>
 <p>It showed that one team was short on people, which leadership then made a priority, and other PMs now use it as their model.</p>
 </div>
@@ -494,12 +500,26 @@ vs.forEach(v=>io.observe(v));})();
 </div></div>
 </div>
 
+<div class="hgrid">
+<div>
+<h3>Finding the work worth automating</h3>
+<p>Our VP wanted to automate the team's repetitive work, but nobody knew how much of it there was. So I pulled the team's tickets and comments from Jira and used AI to sort similar tickets into patterns.</p>
+<p>I didn't trust the AI's patterns on their own. The team leads checked them ticket by ticket, confirming or rejecting each one, and I took out the ones they called one-offs. In the end, <strong>41% of the tickets were repeat work</strong>.</p>
+<div class="k"><div><b>10,194</b>tickets</div><div><b>10,379</b>comments</div><div><b>1,446</b>onboarding and offboarding</div></div>
+<p>Onboarding and offboarding people alone took 1,446 tickets, the clear first thing to automate. The study went to our VP as a nine-page report, and it's now the baseline for the team's automation goal.</p>
+</div>
+<div class="dia"><div class="waf">
+<div class="wg" role="img" aria-label="100 squares, each 1% of 10,194 tickets. 41 of them are blue, for the repeat work."><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="wl"><b>41%</b><span>of 10,194 tickets were repeat work</span><div class="wkey"><span><i></i>Repeat work</span><span><i class="o"></i>One-off work</span></div></div>
+</div><div class="rail b">Team leads confirmed or rejected every pattern before it reached our VP</div></div>
+</div>
+
 <div class="plist">
-<div><span><b>AI bots program.</b> I run the program for eight AI agents across four teams, from the first request to production, including the steering meetings and the weekly update to our VP.</span><em>8 agents</em></div>
-<div><span><b>Utilization report.</b> A 150-tab spreadsheet is now a Python script that builds the report and emails it to 17 people every Tuesday, with no manual work.</span><em>8+ hrs saved a week</em></div>
+<div><span><b>AI bots program.</b> I run the program for eight AI agents across four teams, from the first request to production, including the steering meetings and its weekly update.</span><em>8 agents</em></div>
+<div><span><b>Weekly report to leadership.</b> I own the Strategic Project Report our VP and senior leaders read every week, written around what they care about: security, modernization, efficiency, resilience and cost. AI drafts each summary from the teams' updates, and I edit every one.</span><em>Every week</em></div>
+<div><span><b>Utilization report.</b> A 150-tab spreadsheet is now a script that runs every Tuesday, builds the report for all 12 teams and emails it to 17 people. If it ever fails, it alerts me.</span><em>8+ hrs saved a week</em></div>
 <div><span><b>2027 planning.</b> Mapping which teams depend on which across our two cloud teams, tied to next year's goals.</span><em>2027</em></div>
 <div><span><b>Audit fixes.</b> Coordinating fixes with the owners at more than 20 Hearst businesses.</span><em>20+ businesses</em></div>
-<div><span><b>Automation goal.</b> I showed that 41% of 10,194 support tickets follow patterns we could automate.</span><em>41%</em></div>
 </div>
 </div></section>
 
