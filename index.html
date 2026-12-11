@@ -106,7 +106,7 @@ nav a.l{font-weight:600;font-size:15px;text-decoration:none;color:var(--soft)}na
 <div class="w rcw"><div class="wt"><i></i><i></i><i></i><span>receipt.txt</span></div><div class="rc"><div class="rh"><b>bannabre</b><span id="rlook">look 01, brunch on sunday</span></div><div id="rows"></div><div class="rt" id="rt"><span>the rest of the look</span><span id="rtot"></span></div><p class="rn" id="rn"></p></div></div>
 <div class="w logw"><div class="wt"><i></i><i></i><i></i><span>what the app is doing</span></div><ol class="logb" id="log" aria-label="What the app is doing"></ol></div>
 </div>
-<p class="note">This is the demo from bannabre.com, replayed. The pieces and prices are examples. The steps in the log are the ones the real app runs.</p>
+<p class="note">A replay of the demo on bannabre.com. The pieces and prices are examples, but the steps in the log are the ones the app really runs.</p>
 </header>
 <style>
 .wk-show{position:relative;isolation:isolate;overflow:hidden;padding:clamp(30px,3.4vw,48px) max(5vw,16px) clamp(40px,5vw,72px);background:#3f7fd9 url(img/sky-top.webp) center 30%/cover no-repeat;border-top:2px solid #111}
@@ -235,7 +235,7 @@ const up=e=>{if(e.pointerId!==id)return;id=null;el.classList.remove('wk-held')};
 <div class="head">
 <div>
 <h2>Bannabre turns one secondhand find into a whole outfit.</h2>
-<p class="lede">Vintage and resale are full of one-of-a-kind pieces, but they're hard to shop. Each piece exists once, somewhere among hundreds of shops, and it's gone when it sells. Sellers describe pieces their own way, so search filters often miss them. With Bannabre, you describe a look, or add a piece you found or own, and it puts together full outfits from real listings at 180+ shops, ready to try on before you buy.</p>
+<p class="lede">Vintage and resale are full of one-of-a-kind pieces, but they're hard to shop. Each piece exists once, somewhere among hundreds of shops, and it's gone when it sells. Sellers describe pieces their own way, so search filters often miss them. With Bannabre, you describe a look, or add a piece you found or own, and it curates full outfits from real listings at 180+ shops, ready to try on before you buy.</p>
 <p class="lede">I started the company in 2024. I designed the app, how its AI stylist works and the brand. When the engineer who wrote our first backend left, I taught myself to build the product, with Claude and Lovable (an AI app builder) as my coding tools.</p>
 <div class="k"><div><b>1M+</b>pieces you can style</div><div><b>180+</b>vintage and resale shops</div><div><b>29</b>countries</div></div>
 </div>
@@ -243,7 +243,7 @@ const up=e=>{if(e.pointerId!==id)return;id=null;el.classList.remove('wk-held')};
 <div><dt>Role</dt><dd>Founder, CEO and creative director, 2024 to now</dd></div>
 <div><dt>My part</dt><dd>The app and how it works, the AI stylist's behavior, the brand, the website and the content</dd></div>
 <div><dt>Built with</dt><dd>React, Python and Supabase, FashionCLIP to match pieces, Gemini for try-on, and Claude and Lovable as my coding tools</dd></div>
-<div><dt>Company</dt><dd>Hired and led a small remote team, pitched investors, got approved by eBay's and thredUP's affiliate programs, and filed a patent, a trademark and a design copyright</dd></div>
+<div><dt>Company</dt><dd>Hired and led a small remote team, pitched investors, secured affiliate partnerships with eBay and thredUP, and filed a patent, a trademark and a design copyright myself</dd></div>
 <div><dt>Live</dt><dd><a href="https://bannabre.com">bannabre.com</a></dd></div>
 </dl></div>
 </div>
@@ -259,19 +259,19 @@ const up=e=>{if(e.pointerId!==id)return;id=null;el.classList.remove('wk-held')};
 </div>
 
 <div class="calls">
-<h3>Four more calls that shaped the app</h3>
+<h3>Four decisions behind the app</h3>
 <div class="four">
-<div><h4>Your request comes first</h4><p>A request for a cyberpunk look came back as Y2K boho, because the stylist was leaning too hard on the Pinterest looks I'd given it to learn my taste. Instead of patching that one case, I made it a rule everywhere: what you ask for beats the brand, my taste and your saved style.</p></div>
+<div><h4>Your request comes first</h4><p>A request for a cyberpunk look came back as Y2K boho, because the stylist was leaning too hard on the Pinterest looks I'd given it to learn my taste. So I made it a rule everywhere, not a one-off fix: what you ask for beats the brand, my taste and your saved style.</p></div>
 <div><h4>Something to do while you wait</h4><p>Testers told us that waiting for a look felt long. So while the stylist works, you can browse the rack and try pieces on, and a note tells you when your looks are ready.</p></div>
-<div><h4>No tech talk on the website</h4><p>Words like "AI" and "generated" stay off the website. Instead of explaining the technology, the site lets you watch a look come together.</p></div>
-<div><h4>Measure it, then trust it</h4><p>Matching struggled with real photos, so I measured how much. I tested seven AI models on 70,000 images and published what I found. It's further down this page.</p></div>
+<div><h4>No tech talk on the website</h4><p>Words like "AI" and "generated" stay off the website. The site doesn't explain the technology. It lets you watch a look come together.</p></div>
+<div><h4>Measuring the matching</h4><p>Matching struggled with real photos, so I measured how much: seven AI models, tested on 70,000 images. I published the results as a paper, further down this page.</p></div>
 </div>
 </div>
 
 <div class="rk">
 <div>
 <h3>Fixing the first thing new visitors see</h3>
-<p>The rack is the app's feed of pieces for sale. For new visitors, its first screen was 24 pieces from just two shops, and they weren't the pieces people come to Bannabre for. I asked for vintage that Gen Z actually wants, plus designer pieces, with no single shop taking over. The first fix spread that screen across 16 shops. Then I rebuilt the ranking around 29 style groups from current fashion research, so it doesn't just follow my own taste.</p>
+<p>The rack is the app's feed of pieces for sale. New visitors used to see 24 pieces from just two shops on its first screen. I wanted that screen to show more range: vintage that Gen Z shops for, designer pieces, and no single shop taking over. The first fix spread that screen across 16 shops. Then I rebuilt the ranking around 29 style groups from current fashion research, so it doesn't just follow my own taste.</p>
 <div class="k"><div><b>2 → 16</b>shops on the first screen</div><div><b>29</b>style groups behind the ranking</div></div>
 </div>
 <figure><div class="w"><div class="wt"><i></i><i></i><i></i><span>the rack, first screen</span></div><div class="ba">
@@ -306,7 +306,7 @@ const up=e=>{if(e.pointerId!==id)return;id=null;el.classList.remove('wk-held')};
 </style>
 <section class="band wk-cre" id="creative"><div class="wrap">
 <div class="wk-cre-top"><h2>The brand beyond the app.</h2>
-<p class="wk-sub">Bannabre also sells vintage on Depop, the resale app, and our pieces get short videos like these. A template system I built makes them: give it a piece's photo, price and link, and it renders a 12-second video in the Bannabre look.</p></div>
+<p class="wk-sub">Bannabre also sells vintage on Depop, the resale app. I built a template system that makes videos like these for our pieces: give it a photo, a price and a link, and it renders a 12-second video in the Bannabre look.</p></div>
 <div class="wk-reels">
 <figure class="wk-phone wk-reel"><video data-src="img/reels/leopard_bomber.mp4" poster="img/reels/leopard_bomber.webp" muted loop playsinline preload="none" aria-label="Video: found, a leopard faux fur bomber for $34"></video><figcaption>leopard bomber, $34</figcaption></figure>
 <figure class="wk-phone wk-reel"><video data-src="img/reels/corduroy_jacket.mp4" poster="img/reels/corduroy_jacket.webp" muted loop playsinline preload="none" aria-label="Video: found, a corduroy jacket for $18"></video><figcaption>corduroy jacket, $18</figcaption></figure>
@@ -314,9 +314,9 @@ const up=e=>{if(e.pointerId!==id)return;id=null;el.classList.remove('wk-held')};
 <figure class="wk-phone wk-reel"><video data-src="img/reels/taupe_fur_vest.mp4" poster="img/reels/taupe_fur_vest.webp" muted loop playsinline preload="none" aria-label="Video: found, a taupe faux fur vest for $45"></video><figcaption>taupe fur vest, $45</figcaption></figure>
 </div>
 <div class="wk-cre3">
-<div><b>bannabre.com</b>I led the redesign, from the first proposals to the version that went live in December 2026, on desktop and phone.</div>
-<div><b>New York Fashion Week</b>The fashion brand Cult Gaia invited me to its Spring/Summer 2027 show. I covered it from the front row, Shopbop, the online fashion store, put my outfit in its video from the show, and my own video of it passed 23,000 views.</div>
-<div><b>40+ videos</b>Videos for our Depop listings, breakdowns of runway shows, and posts for our launch.</div>
+<div><b>bannabre.com</b>I led the redesign through several rounds of proposals. It went live on desktop and phone in December 2026.</div>
+<div><b>New York Fashion Week</b>The fashion brand Cult Gaia invited me to its Spring/Summer 2027 show, and I covered it from the front row. Shopbop, the online fashion store, put my outfit in its video from the show, alongside celebrities and influencers. My own video of the show passed 23,000 views.</div>
+<div><b>40+ videos</b>Made with the Python video pipeline I built: Depop listings, runway show breakdowns and posts for our launch.</div>
 </div>
 </div></section>
 <script>
@@ -357,7 +357,7 @@ vs.forEach(v=>io.observe(v));})();
 <p class="lede">The look started on our Instagram, made with our first designer under my direction: a grainy sky, Windows 95 windows and pink stars. I turned it into a system that runs the app, the website and our posts.</p>
 
 <div class="parts">
-<h3>The parts it's made from</h3>
+<h3>What it's made of</h3>
 <p>The colors, type and pieces I use across the website, the app and our posts. This page is built from them too.</p>
 <div class="sysg">
 <div class="w"><div class="wt"><i></i><i></i><i></i><span>color</span></div><div class="sw">
@@ -421,7 +421,7 @@ vs.forEach(v=>io.observe(v));})();
 <div class="head">
 <div>
 <h2>AI image search is much worse with real photos.</h2>
-<p class="lede">Shoppers search with photos they took themselves, but fashion AI models are usually tested on clean shop photos. I wanted to know how big that gap really is. In my paper, The Photo Gap, I tested seven public models on 47,434 real photos and 22,669 shop images, then ran the same searches with a shop photo of each garment.</p>
+<p class="lede">Shoppers search with photos they took themselves, but fashion AI models are usually tested on clean shop photos. I wanted to measure that gap. In my paper, The Photo Gap, I used seven public models to search 22,669 shop images with 47,434 real photos, then ran each search again with a shop photo of the same garment.</p>
 </div>
 <div class="w spec"><div class="wt"><i></i><i></i><i></i><span>paper.txt</span></div><dl>
 <div><dt>Role</dt><dd>Sole author. I designed the study and ran everything.</dd></div>
@@ -437,11 +437,11 @@ vs.forEach(v=>io.observe(v));})();
 </div></div>
 <div class="findings">
 <div><b>Even the best model loses a third</b>Marqo-FashionSigLIP keeps 67% of its accuracy on real photos. DINOv2 keeps just 18%.</div>
-<div><b>Fashion training isn't everything</b>SigLIP, a general model, does about as well as the fashion-trained Marqo-FashionCLIP.</div>
+<div><b>A general model keeps up</b>SigLIP, a general model, does about as well as the fashion-trained Marqo-FashionCLIP.</div>
 <div><b>Bigger barely helps</b>CLIP's large model beats its small one by just 1.7 points on the top result.</div>
 <div><b>Pants are the hardest</b>Every model finds pants and jeans about half as often as tops and dresses.</div>
 <div><b>Cropping helps a little</b>Cropping the photo to the garment wins back about a quarter of the gap.</div>
-<div><b>Read it or rerun it</b>The paper is on <a href="https://arxiv.org/abs/2611.41388">arXiv</a>, and the code is <a href="https://github.com/reemmohanty16/resale-retrieval-bench">on GitHub</a> for anyone to run.</div>
+<div><b>The paper and the code</b>The paper is on <a href="https://arxiv.org/abs/2611.41388">arXiv</a>, and the code is <a href="https://github.com/reemmohanty16/resale-retrieval-bench">on GitHub</a> for anyone to run.</div>
 </div>
 </div></section>
 
@@ -487,7 +487,7 @@ vs.forEach(v=>io.observe(v));})();
 <div class="hgrid">
 <div>
 <h3>The CTO's 110+ programs on one live page, built in under 3 weeks</h3>
-<p>Leaders had no single view of how those programs were going, so someone pieced it together by hand from 11 Jira projects. I talked to them about what they needed and designed one page with five panels, from team health to a list you can filter.</p>
+<p>Leaders had no single view of how those programs were going, so someone pieced it together by hand from 11 Jira projects. I talked to them about what they needed and designed one page with five panels, including team health, a risk register and a list you can filter.</p>
 <p>It pulls from Jira every day and updates itself in Confluence. It flags risks using <strong>rules I wrote</strong>: a date slipping, work marked red or blocked, anything overdue.</p>
 <div class="k"><div><b>110+</b>programs</div><div><b>11</b>teams</div><div><b>0</b>manual updates</div></div>
 <p>It showed that one team was short on people, which leadership then made a priority, and other PMs now use it as their model.</p>
@@ -515,11 +515,11 @@ vs.forEach(v=>io.observe(v));})();
 </div>
 
 <div class="plist">
-<div><span><b>AI bots program.</b> I run the program for eight AI agents across four teams, from the first request to production, including the steering meetings and its weekly update.</span><em>8 agents</em></div>
-<div><span><b>Weekly report to leadership.</b> I own the Strategic Project Report our VP and senior leaders read every week, written around what they care about: security, modernization, efficiency, resilience and cost. AI drafts each summary from the teams' updates, and I edit every one.</span><em>Every week</em></div>
+<div><span><b>AI bots program.</b> Eight AI agents across four teams, which I take from first request to production. I run the steering meetings, write the weekly update and track each agent's usage and AI cost.</span><em>8 agents</em></div>
+<div><span><b>Weekly report to leadership.</b> I own the Strategic Project Report our VP and senior leaders read every week, written around what they care about: security, modernization, efficiency, resilience and cost. AI drafts the summaries from the teams' updates, and I edit each one.</span><em>Every week</em></div>
 <div><span><b>Utilization report.</b> A 150-tab spreadsheet is now a script that runs every Tuesday, builds the report for all 12 teams and emails it to 17 people. If it ever fails, it alerts me.</span><em>8+ hrs saved a week</em></div>
-<div><span><b>2027 planning.</b> Mapping which teams depend on which across our two cloud teams, tied to next year's goals.</span><em>2027</em></div>
-<div><span><b>Audit fixes.</b> Coordinating fixes with the owners at more than 20 Hearst businesses.</span><em>20+ businesses</em></div>
+<div><span><b>2027 planning.</b> I'm running it for our two cloud teams: where their work depends on each other, and how it ties to next year's goals.</span><em>2027</em></div>
+<div><span><b>Audit fixes.</b> I coordinate them with the owners at more than 20 Hearst businesses.</span><em>20+ businesses</em></div>
 </div>
 </div></section>
 
@@ -530,9 +530,9 @@ vs.forEach(v=>io.observe(v));})();
 <section class="band" style="background:var(--panel)"><div class="wrap">
 <h2>Before this</h2>
 <div class="early">
-<div><h4>SunPower</h4><p class="r">Design engineer, then product owner, 2021 to 2023</p>I owned B2B solar software for a $1.8B+ business with 50,000+ customers. What customers told us shaped the roadmap, which cut churn by 25% ($2.3M in revenue kept) and escalations by 30%.</div>
+<div><h4>SunPower</h4><p class="r">Design engineer, then product owner, 2021 to 2023</p>I owned B2B solar software for a $1.8B+ business with 50,000+ customers. I led the customer research behind the roadmap, which cut churn by 25% ($2.3M in revenue kept) and escalations by 30%.</div>
 <div><h4>Sunrun</h4><p class="r">System design engineer, 2021</p>Ranked #2 of 50+ engineers. I built a tool that automated bills of materials and grew the sales pipeline by 15% ($450K+).</div>
-<div><h4>Outlier (Scale AI)</h4><p class="r">AI data specialist, 2023 to 2024</p>I reviewed 500+ answers from GPT-4 and Claude and flagged where they went wrong, to help improve the models.</div>
+<div><h4>Outlier (Scale AI)</h4><p class="r">AI data specialist, 2023 to 2024</p>I evaluated 500+ answers from GPT-4 and Claude and flagged patterns in their mistakes, which went into improving the models.</div>
 </div>
 </div></section>
 
